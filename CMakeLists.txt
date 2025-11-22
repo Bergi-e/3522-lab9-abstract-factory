@@ -5,7 +5,6 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -pedantic")
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(lab9template main.cpp
-        driver.cpp
         door.cpp
         door.hpp
         room.cpp
@@ -15,4 +14,5 @@ add_executable(lab9template main.cpp
         maze.hpp
         factory.cpp
         wall.hpp
-        factory.hpp)
+        factory.hpp
+        mazeGame.hpp)
