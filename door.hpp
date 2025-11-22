@@ -24,8 +24,7 @@ public:
      * @param r1 Pointer to the first room.
      * @param r2 Pointer to the second room.
      */
-    Door(
-        Room* r1,
+    Door(Room* r1,
         Room* r2
     );
 
@@ -40,9 +39,7 @@ public:
      * @param r The current room.
      * @return The connected room.
      */
-    Room* otherSideFrom(
-        Room* r
-    );
+    Room* otherSideFrom(Room* r);
 };
 
 /**
@@ -56,9 +53,8 @@ public:
      * @param r1 Pointer to the first room.
      * @param r2 Pointer to the second room.
      */
-    FairyDoor(
-        Room* r1,
-        Room* r2
+    FairyDoor(Room* r1,
+            Room* r2
     );
 
     /** Describes the fairy door. */
@@ -76,9 +72,8 @@ public:
      * @param r1 Pointer to the first room.
      * @param r2 Pointer to the second room.
      */
-    DystopianDoor(
-        Room* r1,
-        Room* r2
+    DystopianDoor(Room* r1,
+                Room* r2
     );
 
     /** Describes the dystopian door. */
