@@ -33,7 +33,6 @@ int main() {
         dystopianMaze->describe();
     }
 
-    // Cleanup Scenario 2
     delete dystopianMaze;
     delete dystopianFactory;
 

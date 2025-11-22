@@ -1,8 +1,6 @@
 #include "mazeGame.hpp"
 #include "maze.hpp"
 #include "room.hpp"
-#include "wall.hpp"
-#include "door.hpp"
 #include "factory.hpp"
 
 // Constants
