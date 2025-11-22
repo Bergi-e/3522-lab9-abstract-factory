@@ -1,4 +1,3 @@
-// door.cpp
 #include "door.hpp"
 #include "room.hpp"
 
