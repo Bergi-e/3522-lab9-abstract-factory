@@ -8,14 +8,12 @@ Maze::Maze()
 
 Maze::~Maze()
 {
-    // Delete all rooms
     for (Room* room : rooms)
     {
         delete room;
     }
     rooms.clear();
 
-    // Delete all doors
     for (Door* door : doors)
     {
         delete door;
@@ -60,17 +58,47 @@ Room* Maze::getRoom(
 void FairyMaze::describe() const
 {
     cout << "A pretty, magical fairy maze" << endl;
+
+    // 1. Print Rooms
     for (const auto* room : rooms)
     {
         room->describe();
+    }
+
+    // 2. Print Doors and Connections
+    for (const auto* door : doors)
+    {
+        door->describe();
+        door->describeConnection();
+    }
+
+    // 3. Print Walls
+    for (const auto* room : rooms)
+    {
+        room->listWalls();
     }
 }
 
 void DystopianMaze::describe() const
 {
     cout << "An Orwellian dystopian maze" << endl;
+
+    // 1. Print Rooms
     for (const auto* room : rooms)
     {
         room->describe();
+    }
+
+    // 2. Print Doors and Connections
+    for (const auto* door : doors)
+    {
+        door->describe();
+        door->describeConnection();
+    }
+
+    // 3. Print Walls
+    for (const auto* room : rooms)
+    {
+        room->listWalls();
     }
 }
