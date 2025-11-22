@@ -34,6 +34,11 @@ public:
     /** Pure virtual function to describe the door. */
     virtual void describe() const = 0;
 
+    /** * Pure virtual function to describe the connection.
+     * E.g., "This door connects fairy Room 0 and fairy Room 1"
+     */
+    virtual void describeConnection() const = 0;
+
     /**
      * Helper to get the "other" side of the door.
      * @param r The current room.
@@ -59,6 +64,9 @@ public:
 
     /** Describes the fairy door. */
     void describe() const override;
+
+    /** Describes the fairy connection. */
+    void describeConnection() const override;
 };
 
 /**
@@ -78,6 +86,9 @@ public:
 
     /** Describes the dystopian door. */
     void describe() const override;
+
+    /** Describes the dystopian connection. */
+    void describeConnection() const override;
 };
 
 #endif //DOOR_HPP
