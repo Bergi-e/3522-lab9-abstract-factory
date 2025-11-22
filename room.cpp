@@ -33,6 +33,14 @@ void Room::setDoor(Door* d)
     this->door = d;
 }
 
+void Room::listWalls() const
+{
+    for (const auto* wall : walls)
+    {
+        if (wall) wall->describe();
+    }
+}
+
 int Room::getId() const
 {
     return id;

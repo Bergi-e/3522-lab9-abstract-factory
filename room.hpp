@@ -45,6 +45,9 @@ public:
     /** Pure virtual function to describe the room. */
     virtual void describe() const = 0;
 
+    /** Iterates through walls and calls their describe method. */
+    void listWalls() const;
+
     /**
      * Getter for the Room ID.
      * @return The room ID.
