@@ -12,7 +12,6 @@ Room::Room(
 
 Room::~Room()
 {
-    // Room owns its walls, so we delete them here.
     for (Wall* wall : walls)
     {
         delete wall;
