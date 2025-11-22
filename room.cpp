@@ -1,5 +1,59 @@
-//
-// Created by jayde on 2025-11-19.
-//
-
 #include "room.hpp"
+#include "wall.hpp"
+#include "door.hpp"
+
+Room::Room(
+    int id
+) :
+    id(id),
+    door(nullptr)
+{
+}
+
+Room::~Room()
+{
+    // Room owns its walls, so we delete them here.
+    for (Wall* wall : walls)
+    {
+        delete wall;
+    }
+    walls.clear();
+
+}
+
+void Room::addWall(Wall* wall)
+{
+    if (wall)
+    {
+        walls.push_back(wall);
+    }
+}
+
+void Room::setDoor(Door* d)
+{
+    this->door = d;
+}
+
+int Room::getId() const
+{
+    return id;
+}
+
+FairyRoom::FairyRoom(int id) : Room(id)
+{
+}
+
+void FairyRoom::describe() const
+{
+    cout << "fairy Room " << id << ": This room has fairies in it" << endl;
+}
+
+
+DystopianRoom::DystopianRoom(int id) : Room(id)
+{
+}
+
+void DystopianRoom::describe() const
+{
+    cout << "Dystopian Room " << id << ": This room is run down and cracked" << endl;
+}
