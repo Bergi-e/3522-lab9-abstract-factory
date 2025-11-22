@@ -13,4 +13,5 @@ add_executable(lab9template main.cpp
         mazeGame.cpp
         maze.cpp
         maze.hpp
-        factory.cpp)
+        factory.cpp
+        wall.hpp)
